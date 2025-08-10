@@ -1,0 +1,29 @@
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="panel">
+      <header>
+        <h1>Tic Tac Toe</h1>
+      </header>
+      <div class="controls">
+        <button id="modePvP">Player vs Player</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+      <div class="score">
+        <div>X wins: <span id="xWins">0</span></div>
+        <div>O wins: <span id="oWins">0</span></div>
+        <div>Draws: <span id="draws">0</span></div>
+      </div>
+    </div>
+    <div class="panel board-wrap">
+      <div id="message">Make a move</div>
+      <div id="board" class="board"></div>
+      <button id="newGame">New Game</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
